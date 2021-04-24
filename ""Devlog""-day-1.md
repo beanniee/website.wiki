@@ -1,0 +1,9 @@
+Created site
+
+Made CSS file
+
+Made HTML file
+
+Added first game and SC for game
+
+ 
